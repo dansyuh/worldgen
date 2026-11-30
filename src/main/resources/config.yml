@@ -1,0 +1,5 @@
+biome: PLAINS
+biome-radius: 500
+flat-radius: 150
+blend-radius: 100
+surface-y: 64
